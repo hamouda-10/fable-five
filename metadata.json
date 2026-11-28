@@ -1,0 +1,8 @@
+{
+  "name": "Fable — Five Rooms",
+  "description": "Scroll-driven 3D CD box set landing page for Fable — Five Rooms integrated with a complete programming courses platform, USD pricing, crypto checkout, interactive quizzes, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
